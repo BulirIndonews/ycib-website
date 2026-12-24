@@ -274,6 +274,12 @@ section{padding:104px 0;position:relative}
 .gal figcaption{padding:14px 18px 16px;font-size:.92rem;line-height:1.5;color:var(--ink-2)}
 @media (max-width:719px){.gal{gap:10px}.gal figure{grid-column:span 3}.gal .tall{grid-column:span 1;border-radius:var(--r-sm)}.gal .tall figcaption{padding:8px 10px 10px;font-size:.78rem;line-height:1.4}}
 
+.gal-row{display:flex;gap:20px;margin-top:20px}
+.gal-row figure{flex:var(--ar) 1 0;min-width:0;margin:0;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.gal-row img{width:100%;height:auto}
+.gal-row figcaption{padding:14px 18px 16px;font-size:.92rem;line-height:1.5;color:var(--ink-2)}
+@media (max-width:719px){.gal-row{flex-direction:column;gap:10px;margin-top:10px}.gal-row figure{flex:none}}
+
 /* ===== Dukung ===== */
 .support{background:var(--rust);color:#fff;overflow:hidden}
 .support::after{content:"";position:absolute;right:-180px;bottom:-180px;width:520px;height:520px;border-radius:50%;border:80px solid rgba(255,255,255,.07)}
@@ -527,6 +533,14 @@ footer .logo b{color:#fff}
       <figure class="rv"><img src="img/literasi-tegas-foto-bersama.jpg" width="1200" height="900" alt="Foto bersama TEGAS dan YCIB dengan tumpukan buku donasi di meja" loading="lazy"><figcaption>Bersama TEGAS (Taruna Emas Generasi Bangsa) dalam gerakan donasi buku.</figcaption></figure>
       <figure class="rv"><img src="img/diskusi-ntt.jpg" width="1200" height="900" alt="Empat orang berdiskusi mengelilingi meja" loading="lazy"><figcaption>Diskusi bersama para tokoh.</figcaption></figure>
       <figure class="rv"><img src="img/wisma-ntt.jpg" width="1200" height="900" alt="Foto bersama di depan tulisan Wisma NTT" loading="lazy"><figcaption>Silaturahmi di Wisma NTT.</figcaption></figure>
+    </div>
+    <div class="gal-row">
+      <figure class="rv" style="--ar:1.111"><img src="img/diskusi-publik-ntt-narasumber.jpg" width="1200" height="1080" alt="Empat pembicara duduk di meja di depan spanduk Diskusi Publik Proyeksi Pembangunan NTT 5 Tahun ke Depan" loading="lazy"><figcaption>Diskusi publik “Proyeksi Pembangunan NTT 5 Tahun ke Depan” yang digelar BULIR.ID.</figcaption></figure>
+      <figure class="rv" style="--ar:1.869"><img src="img/diskusi-publik-ntt-peserta.jpg" width="1200" height="642" alt="Foto bersama peserta diskusi publik Proyeksi Pembangunan NTT 5 Tahun ke Depan" loading="lazy"><figcaption>Foto bersama peserta diskusi publik tentang pembangunan NTT.</figcaption></figure>
+    </div>
+    <div class="gal-row">
+      <figure class="rv" style="--ar:1.500"><img src="img/tegas-ycib-hari-buku.jpg" width="1200" height="800" alt="Foto bersama peserta kegiatan donasi buku TEGAS" loading="lazy"><figcaption>Foto bersama dalam kegiatan donasi buku TEGAS.</figcaption></figure>
+      <figure class="rv" style="--ar:1.500"><img src="img/komodo-not-for-sale.jpg" width="1200" height="800" alt="Sekelompok pemuda membawa spanduk Komodo Not For Sale" loading="lazy"><figcaption>Aksi “Komodo Not For Sale” untuk perlindungan Taman Nasional Komodo.</figcaption></figure>
     </div>
   </div>
 </section>
