@@ -259,6 +259,14 @@ section{padding:104px 0;position:relative}
 .archive li span{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--rust);white-space:nowrap}
 @media (max-width:640px){.archive li{grid-template-columns:1fr;gap:2px}}
 
+/* ===== Galeri ===== */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gal figure{margin:0;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.gal .tall img{aspect-ratio:3/4;object-position:center 70%}
+.gal figcaption{padding:14px 18px 16px;font-size:.92rem;line-height:1.5;color:var(--ink-2)}
+@media (max-width:719px){.gal{gap:10px}.gal figure{grid-column:span 3}.gal .tall{grid-column:span 1;border-radius:var(--r-sm)}.gal .tall figcaption{padding:8px 10px 10px;font-size:.78rem;line-height:1.4}}
+
 /* ===== Dukung ===== */
 .support{background:var(--rust);color:#fff;overflow:hidden}
 .support::after{content:"";position:absolute;right:-180px;bottom:-180px;width:520px;height:520px;border-radius:50%;border:80px solid rgba(255,255,255,.07)}
@@ -341,6 +349,7 @@ footer .logo b{color:#fff}
       <li><a href="#tentang">Tentang</a></li>
       <li><a href="#program">Program</a></li>
       <li><a href="#jejak">Jejak</a></li>
+      <li><a href="#galeri">Galeri</a></li>
       <li><a href="#kabar">Kabar</a></li>
       <li><a href="#kontak">Kontak</a></li>
       <li><a class="btn btn-rust" href="#dukung">Donasi</a></li>
@@ -476,7 +485,28 @@ footer .logo b{color:#fff}
       <div class="ev rv"><time>Okt 2024<small>Bogor</small></time><div class="box"><h3>Ribuan buku untuk taman baca Adonara</h3><p>YCIB menitipkan ribuan judul buku kepada Perkumpulan Mahasiswa Basodara (PMB) NTT untuk didistribusikan ke taman baca di NTT.</p></div></div>
       <div class="ev rv"><time>Apr 2025<small>Jakarta</small></time><div class="box"><h3>Hari Buku Sedunia bersama TEGAS</h3><p>TEGAS (Taruna Emas Generasi Bangsa) menyerahkan ratusan buku kepada YCIB, diterima Laurensius Januarius, untuk komunitas baca, taman baca, dan perpustakaan sekolah di daerah 3T di NTT.</p></div></div>
       <div class="ev water rv"><time>Agu 2025<small>Manggarai Barat</small></time><div class="box"><h3>Air bersih untuk Kampung Weto</h3><p>Warga Kampung Weto, Desa Galang, Kecamatan Welak, dulu harus berjalan jauh untuk mendapat air bersih. Berkat donasi seorang dermawan melalui YCIB, sarananya kini berdiri dan diresmikan pada 25 Agustus 2025 oleh perwakilan YCIB, Gregorius Agung dan Jefry Darman. Sekitar 600 warga dari 200-an kepala keluarga kini menikmatinya.</p></div></div>
-      <div class="ev water rv"><time>Des 2026<small>Manggarai Barat</small></time><div class="box"><h3>Air bersih mengalir di Kampung Orong</h3><p>Pada 23 Desember 2026, YCIB menyerahkan sarana air bersih kepada warga Dusun Orong, Desa Orong. Sebanyak 470 warga dari 135 kepala keluarga kini menikmatinya.</p></div></div>
+      <div class="ev water rv"><time>Des 2026<small>Manggarai Barat</small></time><div class="box"><h3>Air bersih mengalir di Kampung Orong</h3><p>Pada 23 Desember 2026, YCIB menyerahkan sarana air bersih kepada warga Dusun Orong, Desa Orong. Sebanyak 470 warga dari 135 kepala keluarga kini menikmatinya. Pengerjaan dimulai pada 30 November 2026 dari mata air di area persawahan: membangun bronkaptering, memasang jaringan pipa, dan merenovasi dua bak penampung. Pembangunannya didukung seorang donatur individu, dan serah terima dilakukan perwakilan YCIB, Gregorius Agung dan Jefry Darman, bersama Kepala Desa Orong, Stefanus Hadur.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERI ================= -->
+<section class="programs" id="galeri">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="tag">Galeri</span>
+      <h2>Dari lapangan.</h2>
+    </div>
+    <div class="gal">
+      <figure class="rv"><img src="img/air-weto-peresmian.jpg" width="1200" height="811" alt="Warga dan perwakilan YCIB berjabat tangan di samping prasasti sarana air bersih Kampung Weto" loading="lazy"><figcaption>Peresmian sarana air bersih di Kampung Weto, Desa Galang, Agustus 2025.</figcaption></figure>
+      <figure class="rv"><img src="img/air-mata-air-warga.jpg" width="1200" height="662" alt="Warga berkumpul di bak penampung mata air di tengah kebun" loading="lazy"><figcaption>Warga bersama tim di bak penampung mata air.</figcaption></figure>
+      <figure class="rv"><img src="img/ycib-donatur.jpg" width="896" height="516" alt="Ketua YCIB Rikard Djegadut berjabat tangan dengan salah satu donatur" loading="lazy"><figcaption>Ketua YCIB Rikard Djegadut bersama salah satu donatur YCIB.</figcaption></figure>
+      <figure class="rv tall"><img src="img/air-pipa-1.jpg" width="324" height="720" alt="Warga menyambung pipa air di jalur galian" loading="lazy"><figcaption>Warga menyambung pipa air secara gotong royong.</figcaption></figure>
+      <figure class="rv tall"><img src="img/air-pipa-2.jpg" width="324" height="720" alt="Warga menanam pipa air di antara pepohonan" loading="lazy"><figcaption>Pipa ditanam di sepanjang jalur menuju kampung.</figcaption></figure>
+      <figure class="rv tall"><img src="img/air-pipa-3.jpg" width="325" height="720" alt="Warga menggali jalur pipa di bawah pepohonan" loading="lazy"><figcaption>Menggali jalur pipa di tengah kebun.</figcaption></figure>
+      <figure class="rv"><img src="img/literasi-tegas-foto-bersama.jpg" width="1200" height="900" alt="Foto bersama TEGAS dan YCIB dengan tumpukan buku donasi di meja" loading="lazy"><figcaption>Bersama TEGAS (Taruna Emas Generasi Bangsa) dalam gerakan donasi buku.</figcaption></figure>
+      <figure class="rv"><img src="img/diskusi-ntt.jpg" width="1200" height="900" alt="Empat orang berdiskusi mengelilingi meja" loading="lazy"><figcaption>Diskusi bersama para tokoh.</figcaption></figure>
+      <figure class="rv"><img src="img/wisma-ntt.jpg" width="1200" height="900" alt="Foto bersama di depan tulisan Wisma NTT" loading="lazy"><figcaption>Silaturahmi di Wisma NTT.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -545,12 +575,26 @@ footer .logo b{color:#fff}
       <a href="https://indonews.id/artikel/346336/Resmikan-Air-Bersih-di-NTT-Asri-Hadi-Ajak-Donatur-Hidupkan-Harapan-lewat-YCIB/" target="_blank" rel="noopener">INDONEWS.ID</a>
       <a href="https://www.tvonenews.com/daerah/365982-inspiratif-anak-muda-diaspora-ntt-bawa-air-bersih-ke-kampung-halaman-disambut-sukacita-warga" target="_blank" rel="noopener">tvOne</a>
       <a href="https://rm.id/baca-berita/etalase-bisnis/279102/ycib-hadirkan-air-bersih-untuk-warga-kampung-weto-di-ntt" target="_blank" rel="noopener">RM.id</a>
+      <a href="https://www.jpnn.com/news/ycib-bangun-sarana-air-bersih-untuk-warga-dusun-orong-manggarai-barat" target="_blank" rel="noopener">JPNN</a>
+      <a href="https://seputarcibubur.pikiran-rakyat.com/nasional/pr-17810630119/setelah-kampung-weto-ycib-hadirkan-air-bersih-bagi-warga-kampung-orong-ntt" target="_blank" rel="noopener">Pikiran Rakyat</a>
       <a href="https://bulir.id/" target="_blank" rel="noopener">BULIR.ID</a>
     </div>
 
     <details class="archive rv">
-      <summary>Semua liputan tentang YCIB (13)</summary>
+      <summary>Semua liputan tentang YCIB (25)</summary>
       <ul>
+        <li><time>24 Des 2026</time><a href="https://www.industry.co.id/read/161150/akhirnya-470-warga-kampung-orong-menikmati-air-bersih-terimakasih-ycib" target="_blank" rel="noopener">Akhirnya 470 Warga Kampung Orong Menikmati Air Bersih, Terimakasih YCIB</a><span>Industry.co.id</span></li>
+        <li><time>24 Des 2026</time><a href="https://www.iglobalnews.id/2026/12/24/dua-hari-jelang-natal-ycib-serahkan-sarana-air-bersih-untuk-470-warga-dusun-orong-manggarai-barat/" target="_blank" rel="noopener">Dua Hari Jelang Natal, YCIB Serahkan Sarana Air Bersih untuk 470 Warga Dusun Orong, Manggarai Barat</a><span>iGlobalNews</span></li>
+        <li><time>Des 2026</time><a href="https://www.jpnn.com/news/ycib-bangun-sarana-air-bersih-untuk-warga-dusun-orong-manggarai-barat" target="_blank" rel="noopener">YCIB Bangun Sarana Air Bersih untuk Warga Dusun Orong Manggarai Barat</a><span>JPNN</span></li>
+        <li><time>Des 2026</time><a href="https://seputarcibubur.pikiran-rakyat.com/nasional/pr-17810630119/setelah-kampung-weto-ycib-hadirkan-air-bersih-bagi-warga-kampung-orong-ntt" target="_blank" rel="noopener">Setelah Kampung Weto, YCIB Hadirkan Air Bersih bagi Warga Kampung Orong NTT</a><span>Pikiran Rakyat</span></li>
+        <li><time>Des 2026</time><a href="https://www.telegrafnesia.com/daerah/41318080058/kado-natal-2026-ycib-hadirkan-air-bersih-bagi-470-warga-kampung-orong-manggarai-barat" target="_blank" rel="noopener">Kado Natal 2026, YCIB Hadirkan Air Bersih bagi 470 Warga Kampung Orong Manggarai Barat</a><span>Telegrafnesia</span></li>
+        <li><time>Des 2026</time><a href="https://benang.id/kado-natal-2026-ycib-serahkan-sarana-air-bersih-untuk-warga-dusun-orong-manggarai-barat/" target="_blank" rel="noopener">Kado Natal 2026, YCIB Serahkan Sarana Air Bersih untuk Warga Dusun Orong, Manggarai Barat</a><span>benang.id</span></li>
+        <li><time>Des 2026</time><a href="https://portalbabel.id/ycib-hadirkan-akses-air-bersih-bagi-masyarakat-dusun-orong-di-manggarai-barat/" target="_blank" rel="noopener">YCIB Hadirkan Akses Air Bersih bagi Masyarakat Dusun Orong di Manggarai Barat</a><span>Portal Babel</span></li>
+        <li><time>Des 2026</time><a href="https://rmtvnews.com/kabar/ycib-bangun-sarana-air-bersih-untuk-470-warga-kampung-orong-manggarai-barat/" target="_blank" rel="noopener">YCIB Bangun Sarana Air Bersih untuk 470 Warga Kampung Orong Manggarai Barat</a><span>RMTV News</span></li>
+        <li><time>Des 2026</time><a href="https://id.headtopics.com/news/dahaga-air-bersih-dusun-orong-terwujud-sebelum-natal-90996904" target="_blank" rel="noopener">Dahaga Air Bersih Dusun Orong Terwujud Sebelum Natal</a><span>Head Topics</span></li>
+        <li><time>23 Des 2026</time><a href="https://indonews.id/artikel/357624/Krisis-Air-Minum-Kampung-Orong-Terjawab-YCIB-Serahkan-Sarana-Air-Bersih-untuk-470-Warga/" target="_blank" rel="noopener">Krisis Air Minum Kampung Orong Terjawab, YCIB Serahkan Sarana Air Bersih untuk 470 Warga</a><span>INDONEWS.ID</span></li>
+        <li><time>23 Des 2026</time><a href="https://www.netitalk.co/news/202612232203/kado-natal-dari-ycib-buat-kampung-orong-470-warga-manggarai-barat-akhirnya-menikmati-air-b/" target="_blank" rel="noopener">Kado Natal dari YCIB buat Kampung Orong, 470 warga Manggarai Barat akhirnya menikmati air bersih</a><span>NetiTalk.co</span></li>
+        <li><time>23 Des 2026</time><a href="https://infomoneter.co/didanai-donatur-individu-sarana-air-bersih-di-manggarai-barat-layani-470-warga/" target="_blank" rel="noopener">Didanai Donatur Individu, YCIB Bangun Sarana Air Bersih di Manggarai Barat untuk 470 Warga</a><span>InfoMoneter.co</span></li>
         <li><time>23 Des 2026</time><a href="https://bulir.id/air-bersih-mengalir-di-kampung-orong-soal-berguna-tanpa-menunggu-berkuasa/" target="_blank" rel="noopener">Air Bersih Mengalir di Kampung Orong, Soal Berguna Tanpa Menunggu Berkuasa</a><span>BULIR.ID</span></li>
         <li><time>Sep 2025</time><a href="https://indonews.id/artikel/346336/Resmikan-Air-Bersih-di-NTT-Asri-Hadi-Ajak-Donatur-Hidupkan-Harapan-lewat-YCIB/" target="_blank" rel="noopener">Resmikan Air Bersih di NTT, Asri Hadi Ajak Donatur Hidupkan Harapan lewat YCIB</a><span>INDONEWS.ID</span></li>
         <li><time>28 Agu 2025</time><a href="https://www.tvonenews.com/daerah/365982-inspiratif-anak-muda-diaspora-ntt-bawa-air-bersih-ke-kampung-halaman-disambut-sukacita-warga" target="_blank" rel="noopener">Inspiratif! Anak Muda Diaspora NTT Bawa Air Bersih ke Kampung Halaman, Disambut Sukacita Warga</a><span>tvOne</span></li>
@@ -649,7 +693,7 @@ footer .logo b{color:#fff}
         </a>
         <p style="margin-top:18px;max-width:42ch">Didirikan anak-anak muda NTT diaspora Jakarta untuk pendidikan, literasi, dan pemberdayaan masyarakat Nusa Tenggara Timur.</p>
       </div>
-      <div><h4>Jelajahi</h4><ul><li><a href="#tentang">Tentang</a></li><li><a href="#program">Program</a></li><li><a href="#jejak">Jejak Langkah</a></li><li><a href="#kabar">Kabar</a></li></ul></div>
+      <div><h4>Jelajahi</h4><ul><li><a href="#tentang">Tentang</a></li><li><a href="#program">Program</a></li><li><a href="#jejak">Jejak Langkah</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#kabar">Kabar</a></li></ul></div>
       <div><h4>Terlibat</h4><ul><li><a href="#dukung">Donasi Dana</a></li><li><a href="#dukung">Donasi Buku</a></li><li><a href="#dukung">Relawan &amp; Mitra</a></li><li><a href="https://wa.me/6282257802508" target="_blank" rel="noopener">WhatsApp 0822-5780-2508</a></li></ul></div>
     </div>
     <div class="copy"><span>© <span id="yr">2026</span> Yayasan Cipta Insan Bhakti (YCIB)</span><span>ycib.org</span></div>
